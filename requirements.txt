@@ -1,0 +1,4 @@
+playwright>=1.44
+pytest>=8.0
+allure-pytest>=2.13   # writes allure-results/; viewing the report also needs the Allure CLI (not a pip package): brew install allure
+pyyaml>=6.0
