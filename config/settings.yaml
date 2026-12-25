@@ -1,7 +1,7 @@
 headless: false          # ebay blocks headless more often
-slow_mo_ms: 0
-locale: en-US
-timeout_ms: 30000
-challenge_wait_ms: 45000
-artifacts_dir: artifacts
+slow_mo_ms: 0  # delay between browser actions, raise it to watch the test
+locale: en-US  # browser language
+timeout_ms: 30000  # default wait for each action (milliseconds)
+challenge_wait_ms: 45000  # how long to wait for eBay's browser check
+artifacts_dir: artifacts  # folder for screenshots and traces
 cdp_url: null            # http://localhost:9222 or EBAY_CDP_URL env
